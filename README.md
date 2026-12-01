@@ -95,6 +95,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0012-integer-to-roman](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0012-integer-to-roman/) | Medium |
 | [0049-group-anagrams](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0049-group-anagrams/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0202-happy-number](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0202-happy-number/) | Easy |
@@ -152,6 +153,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0012-integer-to-roman](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0012-integer-to-roman/) | Medium |
 | [0049-group-anagrams](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0049-group-anagrams/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0434-number-of-segments-in-a-string](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0434-number-of-segments-in-a-string/) | Easy |
@@ -219,6 +221,7 @@
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0009-palindrome-number/) | Easy |
+| [0012-integer-to-roman](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0012-integer-to-roman/) | Medium |
 | [0050-powx-n](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0050-powx-n/) | Medium |
 | [0189-rotate-array](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/gupteshmahale04-arch/DSA-With-Python-/tree/main/0202-happy-number/) | Easy |
